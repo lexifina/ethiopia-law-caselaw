@@ -1,0 +1,3 @@
+# How this repository was made
+
+Built by Lexifina's etcaselaw scripts: fetch.py lists the Federal Supreme Court's Digital Law Library (Federal Cassation Decision Series volumes and single cassation decisions) and downloads each PDF once at a paced rate; the embedded Ethiopic fonts get their ToUnicode tables rebuilt from each font's own character map, the text layer is read with pdftotext, and the PDF is deleted. build.py cuts each volume into decisions at the file-number headers, dates each by its Ethiopian-calendar date (converted to Gregorian), leaves out protected matters, and writes one file and one commit per decision in decision-date order, keeping the decisions published earlier unchanged.
