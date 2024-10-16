@@ -4,7 +4,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 Decisions of the Cassation Division of the Federal Supreme Court of Ethiopia, whose interpretations of law bind all federal and regional courts (Federal Courts Proclamation No. 1234/2021, Article 10(1)). One file per decision, `cassation/<year>/<file number>.md`, in Amharic as published by the Court, with YAML front matter (court, date, number, Ethiopian date, volume, url, source); one commit per decision, in the order the decisions were given, dated 12:00 Africa/Addis_Ababa on the day decided (Gregorian), with the Ethiopian calendar date in the `Ethiopian-date` trailer.
 
-Currently: 2,007 decisions from 2004-04-07 to 2024-10-16 (79.5% of the 2,525 decisions the Court has published in its Federal Cassation Decision Series volumes and as single decisions); 489 held back.
+Currently: 2,009 decisions from 2004-04-07 to 2024-10-16 (79.5% of the 2,528 decisions the Court has published in its Federal Cassation Decision Series volumes and as single decisions); 490 held back.
 
 Family, child and sexual-offence cases are left out (any decision whose opening text names marriage, divorce, matrimonial property, maintenance, adoption, paternity, guardianship, a child or minor, or a sexual offence), as are decisions whose text layer cannot be read as Ethiopic.
 
