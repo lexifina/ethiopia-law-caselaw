@@ -15,8 +15,12 @@ The volumes are the Court's published PDFs, copied from Abyssinia Law
 (<https://abyssinialaw.com/decisions/federal-supreme-court-cassation-decisions>). The text is the volumes' own text
 layer; no OCR is used. The PDFs map some Ethiopic glyphs to the neighbouring character (ፍ shown as ፌ, ለ as ሇ), so each
 glyph is read through the embedded font's own character table (`Text-source: publisher text layer, font-mapping
-corrected`). Only volumes where that table resolves at least 98% of Ethiopic letters are taken; older volumes set in
-legacy, non-Unicode Ethiopic fonts are held.
+corrected`). Only volumes where that table resolves at least 98% of Ethiopic letters are taken. Volumes 1 to 7 embed
+Power Geez and Visual Geez Unicode fonts without a character table and type some letters as Latin capitals (`A` for
+አ or ዐ, `E` for እ or ዕ); each such glyph is read through the same font's own table (same font name and glyph count),
+taken from its embedding in a later volume. Every Ethiopic letter the PDF's own text layer names agrees with that
+table. Decisions containing letters set in a legacy, non-Unicode Ethiopic font (Geez1) are held, and the digit 0
+typed as the letter ዐ is kept as printed.
 
 ## Licence
 
