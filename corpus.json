@@ -1,0 +1,11 @@
+{
+  "path": "ethiopia/national/caselaw",
+  "name": "Case law: Ethiopia: Federal Supreme Court cassation decisions in git",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "et/national/caselaw",
+  "coverage": "1,065 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

@@ -6,7 +6,7 @@ federal and regional courts (Federal Courts Proclamation No. 1234/2021, Article 
 12:00 Africa/Addis_Ababa on the day it was decided (Gregorian), with the Ethiopian calendar date in the
 `Ethiopian-date` trailer.
 
-**Private repository.** Family, child and sexual-offence cases are left out (any decision whose opening text names
+Family, child and sexual-offence cases are left out (any decision whose opening text names
 marriage, divorce, adoption, paternity, maintenance, a child or a sexual offence).
 
 ## Source and text
